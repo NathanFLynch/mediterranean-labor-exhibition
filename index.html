@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Virtual Exhibition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <p class="eyebrow" id="hero-course"></p>
+      <h1 id="hero-title"></h1>
+      <p class="hero-sub" id="hero-sub"></p>
+      <p class="hero-author" id="hero-author"></p>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Sections">
+    <div class="nav-inner">
+      <a href="#top" class="nav-home" id="nav-home"></a>
+      <div class="nav-links">
+        <a href="#essay">Essay</a>
+        <a href="#map-section">Map</a>
+        <a href="#rooms">Galleries</a>
+        <a href="#supplementary" id="nav-supp">More</a>
+        <a href="#works-cited">Works Cited</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section id="essay" class="section essay"></section>
+
+    <section id="map-section" class="section map-section">
+      <div class="wrap">
+        <h2 id="map-title"></h2>
+        <div class="lede" id="map-intro"></div>
+      </div>
+      <div class="map-frame wrap-wide">
+        <div id="map" role="region" aria-label="Map of exhibition locations"></div>
+        <ol class="room-index" id="room-index"></ol>
+      </div>
+    </section>
+
+    <section id="rooms" class="section rooms"></section>
+    <section id="supplementary" class="section supplementary"></section>
+    <section id="works-cited" class="section works-cited"></section>
+  </main>
+
+  <footer class="site-footer"><p id="footer-text"></p></footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-close aria-label="Close">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="modal-close" data-close aria-label="Close">&times;</button>
+    <img id="lightbox-img" alt="">
+  </div>
+
+  <script src="content.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
