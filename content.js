@@ -56,42 +56,6 @@ window.EXHIBIT = {
   ------------------------------------------------------------------------ */
   rooms: [
     {
-      id: "thessaloniki",
-      name: "Thessaloniki",
-      place: "Greece",
-      coords: [40.64, 22.94],
-      intro: ``,
-      then: [
-        {
-          image: "images/thessaloniki-then.jpg",
-          creator: "[Photographer]",
-          title: "[Title]",
-          date: "[Date]",
-          medium: "[Medium]",
-          size: "[Dimensions]",
-          collection: "[Current collection / original publication]",
-          source: "[Where you got the image]",
-          sourceUrl: "",
-          description: `[150–250 word description.]`,
-        },
-      ],
-      now: [
-        {
-          image: "images/thessaloniki-now.jpg",
-          creator: "[Photographer]",
-          title: "[Title]",
-          date: "[Date]",
-          medium: "[Medium]",
-          size: "",
-          collection: "[Publication / agency]",
-          source: "[Where you got the image]",
-          sourceUrl: "",
-          description: `[150–250 word description.]`,
-        },
-      ],
-    },
-
-    {
       id: "aegina",
       name: "Aegina",
       place: "Greece",
@@ -128,14 +92,14 @@ window.EXHIBIT = {
     },
 
     {
-      id: "naples",
-      name: "Naples",
-      place: "Italy",
-      coords: [40.85, 14.27],
+      id: "thessaloniki",
+      name: "Thessaloniki",
+      place: "Greece",
+      coords: [40.64, 22.94],
       intro: ``,
       then: [
         {
-          image: "images/naples-then.jpg",
+          image: "images/thessaloniki-then.jpg",
           creator: "[Photographer]",
           title: "[Title]",
           date: "[Date]",
@@ -149,7 +113,7 @@ window.EXHIBIT = {
       ],
       now: [
         {
-          image: "images/naples-now.jpg",
+          image: "images/thessaloniki-now.jpg",
           creator: "[Photographer]",
           title: "[Title]",
           date: "[Date]",
@@ -164,14 +128,14 @@ window.EXHIBIT = {
     },
 
     {
-      id: "genoa",
-      name: "Genoa",
+      id: "trieste",
+      name: "Trieste",
       place: "Italy",
-      coords: [44.41, 8.93],
+      coords: [45.65, 13.77],
       intro: ``,
       then: [
         {
-          image: "images/genoa-then.jpg",
+          image: "images/trieste-then.jpg",
           creator: "[Photographer]",
           title: "[Title]",
           date: "[Date]",
@@ -185,7 +149,43 @@ window.EXHIBIT = {
       ],
       now: [
         {
-          image: "images/genoa-now.jpg",
+          image: "images/trieste-now.jpg",
+          creator: "[Photographer]",
+          title: "[Title]",
+          date: "[Date]",
+          medium: "[Medium]",
+          size: "",
+          collection: "[Publication / agency]",
+          source: "[Where you got the image]",
+          sourceUrl: "",
+          description: `[150–250 word description.]`,
+        },
+      ],
+    },
+
+    {
+      id: "ibiza",
+      name: "Ibiza",
+      place: "Spain",
+      coords: [38.91, 1.43],
+      intro: ``,
+      then: [
+        {
+          image: "images/ibiza-then.jpg",
+          creator: "[Photographer]",
+          title: "[Title]",
+          date: "[Date]",
+          medium: "[Medium]",
+          size: "[Dimensions]",
+          collection: "[Current collection / original publication]",
+          source: "[Where you got the image]",
+          sourceUrl: "",
+          description: `[150–250 word description.]`,
+        },
+      ],
+      now: [
+        {
+          image: "images/ibiza-now.jpg",
           creator: "[Photographer]",
           title: "[Title]",
           date: "[Date]",
