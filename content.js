@@ -164,14 +164,14 @@ window.EXHIBIT = {
     },
 
     {
-      id: "ibiza",
-      name: "Ibiza",
+      id: "balearic",
+      name: "Balearic Islands",
       place: "Spain",
-      coords: [38.91, 1.43],
+      coords: [39.57, 2.65],
       intro: ``,
       then: [
         {
-          image: "images/ibiza-then.jpg",
+          image: "images/balearic-then.jpg",
           creator: "[Photographer]",
           title: "[Title]",
           date: "[Date]",
@@ -185,7 +185,7 @@ window.EXHIBIT = {
       ],
       now: [
         {
-          image: "images/ibiza-now.jpg",
+          image: "images/balearic-now.jpg",
           creator: "[Photographer]",
           title: "[Title]",
           date: "[Date]",
