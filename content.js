@@ -174,12 +174,12 @@ In Mediterranean coastal communities, the sea is both a workplace and a source o
       then: [
         {
           image: "images/balearic-then.jpg",
-          creator: "Denise Bellon (French, 1902–1999)",
+          creator: "Denise Bellon",
           title: "Fisherman Mending His Nets, Ibiza, Balearic Islands, Spain",
-          date: "1935 (per museum record)",
+          date: "1935",
           medium: "Ferrotyped gelatin silver print",
           size: "11 3/8 × 9 in.",
-          collection: "Syracuse University Art Museum, Gift of Dr. James and Debra Pearl (2021.0410)",
+          collection: "Syracuse University Art Museum, Gift of Dr. James and Debra Pearl",
           source: "Syracuse University Art Museum Online Collections",
           sourceUrl: "https://onlinecollections.syr.edu/objects/44609/fisherman-mending-his-nets-ibiza-balearic-islands-spain-a",
           description: `The tender, deliberate care this man puts into mending his fishing net is wonderful. Simple tedious work like this was the backbone of traditional Mediterranean labor. An interesting aspect about this photograph is the two small cats in the background. The cats seem intrigued by the man working on his net. The cats bring a sense of calm to the picture as they carefully watch what the man is doing. This calmness feeds into the nostalgia. However, another important reminder is that a photographer is also behind the camera. The cats may also be looking at the photographer, carefully examining them, which reminds the viewer that photographs are taken not just by a camera but by a real person behind it. Additionally, the stone steps and white buildings in the background are distinctly Mediterranean. Showing how deeply rooted labor by the sea is in Mediterranean coastal living.`,
