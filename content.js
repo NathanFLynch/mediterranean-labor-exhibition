@@ -83,7 +83,7 @@ In Mediterranean coastal communities, the sea is both a workplace and a source o
       now: [
         {
           image: "images/aegina-now.jpg",
-          creator: "Photographer unknown",
+          creator: "Unknown",
           title: "Fishing boats in the harbor of Aegina",
           date: "n.d.",
           medium: "Digital photograph",
@@ -118,7 +118,7 @@ In Mediterranean coastal communities, the sea is both a workplace and a source o
       now: [
         {
           image: "images/thessaloniki-now.jpg",
-          creator: "Photographer unknown",
+          creator: "Unknown",
           title: "Port of Thessaloniki container terminal",
           date: "published 2019",
           medium: "Digital photograph",
@@ -153,7 +153,7 @@ In Mediterranean coastal communities, the sea is both a workplace and a source o
       now: [
         {
           image: "images/trieste-now.jpg",
-          creator: "Photographer unknown",
+          creator: "Unknown",
           title: "Workers and cargo ship at the Port of Trieste",
           date: "published 2026",
           medium: "Digital photograph",
@@ -188,7 +188,7 @@ In Mediterranean coastal communities, the sea is both a workplace and a source o
       now: [
         {
           image: "images/balearic-now.jpg",
-          creator: "Photographer unknown",
+          creator: "Unknown",
           title: "Supermarket aisle",
           date: "published 2026",
           medium: "Digital photograph",
