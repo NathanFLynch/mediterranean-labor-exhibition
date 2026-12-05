@@ -86,7 +86,7 @@ h2::after {
 .prose p { margin: 0 0 1.15em; }
 .prose h3 { font-size: 1.6rem; margin: 2rem 0 .8rem; }
 .essay .prose > p:first-of-type::first-letter {
-  float: left; font-size: 4.2em; line-height: .85; padding: .06em .1em 0 0; color: var(--sea);
+  font-size: 1.5em; line-height: 1; color: var(--sea);
 }
 .lede { font-size: 1.2rem; color: var(--ink-soft); }
 
