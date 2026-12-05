@@ -73,7 +73,7 @@ In Mediterranean coastal communities, the sea is both a workplace and a source o
           title: "Fishermen on the Island of Aegina",
           date: "ca. 1950",
           medium: "Black-and-white negative",
-          size: "w60 × h60 cm",
+          size: "60 × 60 cm",
           collection: "Benaki Museum, Athens",
           source: "Google Arts & Culture",
           sourceUrl: "https://artsandculture.google.com/asset/fishermen-on-the-island-of-aegina/yQG5DUQYJF0Uvw",
